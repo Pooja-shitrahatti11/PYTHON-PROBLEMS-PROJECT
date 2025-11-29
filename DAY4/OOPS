@@ -1,0 +1,20 @@
+#ENCAPSULATION
+#POLYMORPHISM-Many functions
+-#FUNCTION OVERLOADING  int add(a,b)
+-#FUNCTION OVER RIDING   
+-#OPERATOR OVERLOADING
+#INHERITANCES
+#ABSTRACTION
+
+
+#public-access anywhere in the class
+#private-only access the in the  private class
+#protected-it can acess throuhout the packages
+#default-it cannot be accesed in the sub class
+
+#super class- it requried a child class to access default 
+
+
+#locals-ONLY OUTSIDE THE CLASS VARIABLE IS DECLARED
+#INSTANCES-BOTH OUTSIDE AND INSIDE THE CLASS
+#CLASS VARIABLE-HIDDEN VAIABLES
